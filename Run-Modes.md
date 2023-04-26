@@ -2,7 +2,7 @@ A run configuration is set by a list of dictionaries, each dictionary correspond
 
 Handing of these options is done in the TrialManager class. 
 
-See example run configurations in configuration_examples[configuration_examples.py](https://github.com/syorkp/SimFish/blob/proj_vision_az/Configurations/Run-Configurations/configuration_examples.py).py file. 
+See example run configurations in [configuration_examples.py](https://github.com/syorkp/SimFish/blob/proj_vision_az/Configurations/Run-Configurations/configuration_examples.py) file. 
 
 
 There are four options for Run Mode: 
