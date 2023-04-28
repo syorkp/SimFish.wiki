@@ -28,7 +28,7 @@ Paramecia:
 * Jumping/escape gait speed - 10mms-1 (Paramecium turns sideways and moves several body lengths at this rate (Bray et al., 1992; Hamel et al., 2010), and therefore should only happen for a step.)
 
 Predator:
-* Diameter - 6.4mm (?)
+* Diameter - 6.4mm (conflicting info but think was to match onset of loom stimulus used in lab)
 * Speed - ? (Set practically to incentivise use of C-start escapes)
 * Initial distance - 18.2mm (Set practically to incentivise use of C-start escapes)
 
