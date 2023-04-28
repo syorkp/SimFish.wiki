@@ -8,7 +8,7 @@ Fish body:
 * Length - 4.4mm (Singleman & Holtzman, 2014)
 * Head diameter - set to match intraretinal distance.
 * Intraretinal distance - 0.5mm (Bianco et al., 2011)
-* Mouth diameter - ? (Set practically)
+* Mouth diameter - 0.8mm (Set practically, should be lower)
 
 Visual system:
 * UV photoreceptor num - 55 (At 8 d.p.f, fish have around 2,400 cones per eye (Yoshimatsu et al., 2020), so a 1D strip would be given by N=2sqrt(2400/pi) = 55.) NOTE: Think the justification for this changed at some point?
@@ -16,11 +16,11 @@ Visual system:
 * Strike zone size, PR spacing etc. - Not sure, was recent addition.
 * Red photoreceptor number - 63 (UV:Red ratio of 0.87 in larvae 3-4dpf (Allison et al., 2010).
 * Red receptive field size - 0.76 degrees (assume same size as UV).
-* Eye vergence - 76.4 degrees for permanantly converged eyes. (Bianco et al., 2011).
+* Eye vergence - 76.4 degrees for permanently converged eyes. (Bianco et al., 2011).
 * Visual field - 163 degrees.
 
 Paramecia:
-* Diameter - 0.1mm (https://pubmed.ncbi.nlm.nih.gov/31598862/#:~:text=Even%20without%20a%20microscope%2C%20Paramecium,that%20are%20covered%20with%20cilia)
+* Diameter - 0.1mm ([Van Houten, 2019](https://pubmed.ncbi.nlm.nih.gov/31598862/#:~:text=Even%20without%20a%20microscope%2C%20Paramecium,that%20are%20covered%20with%20cilia))
 * Max turning rate - 0.04 radians per step (set practically to produce linear wavy).
 * Max reorienting rate - Pi radians per step (set practically to allow full reorientation within a step).
 * Slow gait speed - 0.5mms-1 (Hamel et al., 2010)
@@ -30,7 +30,7 @@ Paramecia:
 Predator:
 * Diameter - 6.4mm (?)
 * Speed - ? (Set practically to incentivise use of C-start escapes)
-* Initial distance - ?
+* Initial distance - 18.2mm (Set practically to incentivise use of C-start escapes)
 
 * Step duration - 200ms (to match the average duration of a bout, including burst and glide phases (Severi et al., 2014)
  
@@ -38,8 +38,8 @@ Predator:
 
 Visual range:
 * background brightness - 0.1 (set practically to allow for sufficient noise in photon counts).
-* Light gain - 125.7 (set practically to allow high enough? SNR up to 10mm, to which fish have shown to initiate hunting, Bolton et al. 2019).
-* Dark gain - 60 - (set practically to how high enough SNR up to Xmm).
+* Light gain - 125.7 (set practically to allow 1.5:1 SNR at 10mm, and close to inf:1 SNR at 3.7mm to which fish have shown to initiate hunting, Bolton et al. 2019). NOTE, will need recalibrating.
+* Dark gain - 60 - (set practically to how 1.5:1 SNR at 3.7mm).
 
 Capture restrictions - all set so that capture success spatial plots match strike zone plots (Raphael data):
 * Fraction capture permitted - 0.2
